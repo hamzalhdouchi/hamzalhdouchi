@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hamza Lhadouchi</h1>
+<h1 align="center">Hi , I'm Hamza Lhadouchi</h1>
 
 I am Hamza Lhadouchi, a Full Stack Developer specializing in building scalable web applications. I am a tech enthusiast & a self learner passionate about creating efficient and elegant solutions.
 
