@@ -70,7 +70,7 @@ There are more on my [repositories page](https://github.com/hamzalhdouchi?tab=re
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg">
   <source media="(max-width: 1100px)" srcset="assets/activity-small-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" alt="562 contributions in the last 12 months. 4,491 since January 2024. Longest streak 66 days, current streak 2 days. Main languages by number of public repositories: Java 13, PHP 8, HTML 7, JavaScript 5, C 4." width="100%">
+  <img src="assets/activity-light.svg" alt="563 contributions in the last 12 months. 7,821 since June 2022. Longest streak 78 days, current streak 3 days. Main languages by number of public repositories: Java 13, PHP 8, HTML 7, JavaScript 6, C 4." width="100%">
 </picture>
 </p>
 <!-- /activity -->
