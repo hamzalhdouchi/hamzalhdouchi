@@ -70,7 +70,7 @@ There are more on my [repositories page](https://github.com/hamzalhdouchi?tab=re
   <source media="(max-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg">
   <source media="(max-width: 1100px)" srcset="assets/activity-small-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" alt="563 contributions in the last 12 months. 7,821 since June 2022. Longest streak 78 days, current streak 3 days. Main languages by number of public repositories: Java 13, PHP 8, HTML 7, JavaScript 6, C 4." width="100%">
+  <img src="assets/activity-light.svg" alt="579 contributions in the last 12 months. 7,837 since June 2022. Longest streak 78 days, current streak 4 days. Main languages by number of public repositories: Java 13, PHP 8, HTML 7, JavaScript 6, C 4." width="100%">
 </picture>
 </p>
 <!-- /activity -->
@@ -91,7 +91,7 @@ There are more on my [repositories page](https://github.com/hamzalhdouchi?tab=re
 <p>
 <picture>
   <source media="(max-width: 1100px)" srcset="assets/platform-small.svg">
-  <img src="assets/platform.svg" alt="A platform sign with a joke. Why did the cache refuse to apologise? It was still serving the old version of events. On the platform edge: Mind the gap between localhost and production." width="100%">
+  <img src="assets/platform.svg" alt="A platform sign with a joke. What do you call a bug found on Friday at 5 pm? A Monday feature. On the platform edge: Mind the gap between localhost and production." width="100%">
 </picture>
 </p>
 <!-- /platform -->
