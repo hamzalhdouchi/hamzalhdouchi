@@ -91,7 +91,7 @@ There are more on my [repositories page](https://github.com/hamzalhdouchi?tab=re
 <p>
 <picture>
   <source media="(max-width: 1100px)" srcset="assets/platform-small.svg">
-  <img src="assets/platform.svg" alt="A platform sign with a joke. How many commits does it take to fix a typo? Three: fix, fix again, final fix. On the platform edge: Mind the gap between localhost and production." width="100%">
+  <img src="assets/platform.svg" alt="A platform sign with a joke. Why is the database always last to leave? It has to wait for every transaction. On the platform edge: Mind the gap between localhost and production." width="100%">
 </picture>
 </p>
 <!-- /platform -->
